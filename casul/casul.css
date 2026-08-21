@@ -1,0 +1,365 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+
+
+#p1{
+    color:#ffd93b;
+    font-family:"Oswald", sans-serif;
+    font-size: 160px;
+    font-weight: 500;
+    position: relative;
+    top: 225px;
+    left:200px;
+    width: 500px;
+}
+
+#p2{
+    color:white;
+    position:relative;
+    font-size: 40px;
+    font-family: "Oswald", sans-serif;
+    top:20px;
+    left:200px;
+    width: 600px;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 5s cubic-bezier(0.16, 1, 0.3, 1), transform 5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes canvaFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px); /* Começa 30 pixels abaixo */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0); /* Vai para a posição original */
+  }
+}
+
+/* Classe que você aplica no elemento ou container que vai surgir */
+.efeito-surgir {
+  animation: canvaFadeIn 5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+#div1{
+   background-image: URL(Apresentação\ Simples\ Básica\ Elegante\ e\ Profissional\ Preto\ Branco.png);
+   height: 800px;
+  position: relative;
+  top:-150px
+}
+
+#div2{
+  border: solid black;
+  position: relative;
+  position: absolute;
+  top:650px;
+  width: 1883px;
+   background-image: URL(Apresentação\ Simples\ Básica\ Elegante\ e\ Profissional\ Preto\ Branco.png);
+}
+
+#p3{
+  color:#ffd93b;
+    font-family:"Oswald", sans-serif;
+    font-size: 100px;
+    font-weight: 500;
+    position: relative;
+    top: 225px;
+    left:200px;
+    width: 800px;
+    position: relative;
+    top: -20px;
+}
+
+#p4{
+   color:rgb(255, 255, 255);
+    position:relative;
+    font-size: 40px;
+    font-family: "Oswald", sans-serif;
+    top:-60px;
+    left:200px;
+    width: 600px;
+}
+
+#p5{
+  color:rgb(255, 255, 255);
+    position:relative;
+    font-size: 30px;
+    font-family: "Oswald", sans-serif;
+    top:-60px;
+    left:250px;
+    width: 600px;
+}
+
+#hr1{
+  position: absolute;
+  top: 450px;
+  height: 1px;
+  width: 900px;
+  background-color: rgb(194, 194, 194);
+}
+
+#p6{
+  color:rgb(255, 255, 255);
+    position:relative;
+    font-size: 30px;
+    font-family: "Oswald", sans-serif;
+    top:-60px;
+    left:250px;
+    width: 600px;
+}
+
+#hr2{
+  position: absolute;
+  top: 525px;
+  height: 1px;
+  width: 900px;
+  background-color: rgb(194, 194, 194);
+  
+}
+
+#p7{
+color:rgb(255, 255, 255);
+    position:relative;
+    font-size: 30px;
+    font-family: "Oswald", sans-serif;
+    top:-60px;
+    left:250px;
+    width: 600px;  
+}
+
+#hr3{
+  position: absolute;
+  top: 600px;
+  height: 1px;
+  width: 900px;
+  background-color: rgb(194, 194, 194);
+}
+
+#p8{
+color:rgb(255, 254, 254);
+    position:relative;
+    font-size: 30px;
+    font-family: "Oswald", sans-serif;
+    top:-60px;
+    left:250px;
+    width: 600px;  
+}
+
+#hr4{
+  position: absolute;
+  top: 675px;
+  height: 1px;
+  width: 900px;
+  background-color: rgb(194, 194, 194);
+}
+
+#div3{
+  width: 30px;
+  height: 30px;
+  background-color: #ffd93b;
+  position: absolute;
+  top: 400px;
+  left:200px;
+}
+
+#div4{
+  width: 30px;
+  height: 30px;
+  background-color: #ffd93b;
+  position: absolute;
+  top: 70px;
+  left:00px;
+}
+
+#div5{
+  width: 30px;
+  height: 30px;
+  background-color: #ffd93b;
+  position: absolute;
+  top: 150px;
+  left:00px;
+}
+
+
+#div6{
+  width: 30px;
+  height: 30px;
+  background-color: #ffd93b;
+  position: absolute;
+  top: 220px;
+  left:00px;
+}
+
+#div7{
+  background-color: white;
+  border-radius: 30px;
+  font-family:"Oswald", sans-serif ;
+  font-size: 30px;
+  width: 600px;
+  height: 440px;
+  position: absolute;
+  top:300px;
+  left: 1100px;
+}
+
+#p9{
+  position: relative;
+  top: 80px;
+  left: 120px;
+  width: 400px;
+}
+
+#p10{
+  position: relative;
+  top: 120px;
+  left: 120px;
+  width: 400px;
+}
+#img1{
+  width: 100px;
+  position: absolute;
+  left:10px;
+  top:160px;
+  
+}
+
+#div8{
+  border:solid black;
+  position: relative;
+  top: 600px;
+  height: 800PX;
+}
+
+#P11{
+ color:#000000;
+    font-family:"Oswald", sans-serif;
+    font-size: 100px;
+    font-weight: 500;
+    position: relative;
+    width: 800px;
+    position: absolute;
+    top: 200px; 
+    LEFT:200PX;
+}
+
+#P12{
+ color:rgb(0, 0, 0);
+    position:relative;
+    font-size: 30px;
+    font-family: "Oswald", sans-serif;
+    top:575px;
+    left:200px;
+    width: 600px;  
+}
+
+#div13{
+  background-image: url('Apresentação\ Simples\ Básica\ Elegante\ e\ Profissional\ Preto\ Branco\ \(1\).png');
+  position: absolute;
+  width: 888px;
+  height: 805px;
+  top: 1390px;
+  left: 1000px;
+}
+
+#div14{
+  position: absolute;
+  background: linear-gradient(to top, rgba(38, 38, 38, 1) 0%, rgba(21, 21, 21, 1)100%);
+  width: 650px;
+  height: 200px;
+  left: 1230px;
+  top: 1400px;
+  border:solid  #ffd93b;
+}
+  
+#p13{
+  color:#ffd93b;
+    font-family:"Oswald", sans-serif;
+    font-size: 100px;
+    font-weight: 500;
+    position: absolute;
+    top: -75px;
+    left:100px;
+    width: 100px;
+}
+
+#img2{
+  width: 500px;
+  position: absolute;
+  border-radius: 30px;
+  border: solid #ffd93b;
+  left:1300px ;
+  top: 1650px;
+}
+
+#div15{
+  background-image: URL('Apresentação\ Simples\ Básica\ Elegante\ e\ Profissional\ Preto\ Branco.png');
+  position: relative;
+  top: 580px;
+  height: 800px;
+}
+
+#p14{
+  color:#ffd93b;
+    font-family:"Oswald", sans-serif;
+    font-size: 100px;
+    font-weight: 500;
+    position: absolute;
+    top: 250px;
+    left:600px;
+    width: 800px;
+}
+
+#p15{
+  color:rgb(255, 255, 255);
+    position:absolute;
+    font-size: 30px;
+    font-family: "Oswald", sans-serif;
+    top:500px;
+    left:725px;
+    width: 400px;
+}
+
+#div16{
+position: relative;
+top:580px;
+background-image: URL('aura.jpg');
+background-size: cover;
+height: 800px;
+
+
+}
+
+#p16{
+    color:#ffd93b;
+    font-family:"Oswald", sans-serif;
+    font-size: 80px;
+    font-weight: 500;
+    position: absolute;
+    top: 100px;
+    left:200px;
+    width: 800px;
+    height: 400px;
+}
+
+#p17{
+  color:rgb(255, 255, 255);
+    position:absolute;
+    font-size: 30px;
+    font-family: "Oswald", sans-serif;
+    top:400px;
+    left:200px;
+    width: 400px;
+}
+
+#spam1{
+  color: rgb(0, 174, 255);
+}
