@@ -403,7 +403,309 @@ height: 800px;
 
 #div19{
   position: relative;
-  background-color: orange;
-  height: 300px;
+  height: 600px;
   top: 700px;
 }
+
+#p23{
+  color:#ffd93b;
+    font-family:"Oswald", sans-serif;
+    font-size: 70px;
+    font-weight: 500;
+    position: relative;
+    top: 25px;
+   left: 400px;
+    
+    
+}
+
+#p20{
+  color:rgb(0, 0, 0);
+    position:relative;
+    font-size: 40px;
+    font-family: "Oswald", sans-serif;
+    width: 600px;
+    text-align: center;
+}
+
+#p21{
+  color:rgb(0, 0, 0);
+    position:relative;
+    font-size: 40px;
+    font-family: "Oswald", sans-serif;
+    text-align: center;
+    width: 600px;
+}
+
+#p22{
+  color:rgb(0, 0, 0);
+    position:relative;
+    font-size: 40px;
+    font-family: "Oswald", sans-serif;
+    text-align: center;
+    width: 600px;
+}
+
+#div20{
+  position: relative;
+  top: 250px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+#spam2{
+  color:rgb(0, 0, 0);
+    position:relative;
+    font-size: 40px;
+    font-family: "Oswald", sans-serif;
+    font-weight: 200;
+    
+}
+
+#spam3{
+  color:rgb(0, 0, 0);
+    position:relative;
+    font-size: 40px;
+    font-family: "Oswald", sans-serif;
+    font-weight: 200;
+    
+}
+
+#spam4{
+  color:rgb(0, 0, 0);
+    position:relative;
+    font-size: 40px;
+    font-family: "Oswald", sans-serif;
+    font-weight: 200;
+    
+}
+
+#img3{
+  position: relative;
+  top:-150px;
+  left: 250px;
+}
+#img4{
+  position: relative;
+  top:-150px;
+  left: 1360px;
+}
+#img5{
+  position: relative;
+  top:-150px;
+  left: 690px;
+}
+
+#div21{
+background-image: url('finnibuzini.png');
+height: 40px;
+position: relative;
+top: 800px;
+}
+
+#div22{
+  position: relative;
+  top: 680px;
+  background-image: url('aura.jpg');
+  height: 1000px;
+}
+
+#p23{
+ color:#ffd93b;
+    font-family:"Oswald", sans-serif;
+    font-size: 120px;
+    font-weight: 500;
+    position: relative;
+    position: relative;
+    top:75px;
+    left: 120px;
+   
+}
+
+#p24{
+  color:rgb(255, 255, 255);
+    position:relative;
+    font-size: 40px;
+    font-family: "Oswald", sans-serif;
+    font-weight: 200;
+    position: relative;
+    left: 1000px;
+}
+
+#p25{
+ color:#ffd93b;
+    font-family:"Oswald", sans-serif;
+    font-size: 100px;
+    font-weight: 500;
+    position: relative;
+    position: relative;
+    top:200px;
+    left: 120px;
+   width:800px;
+}
+
+#p26{
+  color:rgb(255, 255, 255);
+    position:relative;
+    font-size: 40px;
+    font-family: "Oswald", sans-serif;
+    font-weight: 200;
+    position: relative;
+    left: 120px;
+    top:-30px;
+}
+
+#div23{
+  background-image: url('fundográfico.png');
+  position: relative;
+  top: 750px;
+}
+
+.grafico-container {
+  max-width: 500px;
+  font-family: sans-serif;
+  padding: 16px;
+}
+
+.linha-grafico {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.rotulo {
+  width: 50px;
+  font-weight: bold;
+  color: white;
+}
+
+.barra-container {
+  flex: 1;
+  background-color: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.barra {
+  height: 24px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 8px;
+  transition: width 0.4s ease;
+  position: absolute;
+  left: 150px;
+  border-radius: 30px;
+}
+
+.valor {
+  color: rgb(0, 0, 0);
+  font-size: 12px;
+  font-weight: bold;
+}
+
+#div24{
+  width: 750px;
+  position: relative;
+  left:925px;
+  top:-500px;
+}
+
+#div25{
+  background-image: url('casa\ inteligente.png');
+  height: 1200px;
+  position: relative;
+  top:650px;
+}
+
+#p28{
+  color:rgb(255, 255, 255);
+    position:relative;
+    font-size: 40px;
+    font-family: "Oswald", sans-serif;
+    font-weight: 200;
+    position: relative;
+    left: 120px;
+    top:100px;
+}
+
+#p27{
+   color:#ffd93b;
+    font-family:"Oswald", sans-serif;
+    font-size: 100px;
+    font-weight: 500;
+    position: relative;
+    position: relative;
+    top:200px;
+    left: 120px;
+   width:800px;
+}
+
+#img6{
+  position: relative;
+  width:500px ;
+  left:700px;
+  top:-450px;
+  height: 400px;
+  object-fit: cover;
+  
+}
+
+#img7{
+  position: relative;
+  width: 500px;
+  left: 800px;
+  top:-450px;
+  height:400px;
+   object-fit: cover;
+}
+
+#p29{
+color:#ffd93b;
+    font-family:"Oswald", sans-serif;
+    font-size: 50px;
+    font-weight: 500;
+    position: relative;
+    top:-500px;
+    width: 500px;
+    left: 750px;
+    
+    
+ 
+}
+
+#p30{
+color:#ffd93b;
+    font-family:"Oswald", sans-serif;
+    font-size: 50px;
+    font-weight: 500;
+    position: relative;
+    width: 500px;
+    top: -700px;
+    left: 1380px;
+    
+ 
+}
+
+#p31{
+  color:#ffffff;
+    font-family:"Oswald", sans-serif;
+    font-size: 50px;
+    font-weight: 300;
+    position: relative;
+    width: 500px;
+    top: -650px;
+    left: 750px;
+  }
+
+  #p32{
+ color:#ffffff;
+    font-family:"Oswald", sans-serif;
+    font-size: 50px;
+    font-weight: 300;
+    position: relative;
+    width: 500px;
+    top: -775px;
+    left: 1380px;
+  }
